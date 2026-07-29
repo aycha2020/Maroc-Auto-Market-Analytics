@@ -1,0 +1,45 @@
+[2026-07-24T09:25:28.953+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-07-24T09:25:28.964+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_test manual__2026-07-24T09:25:02.448058+00:00 [queued]>
+[2026-07-24T09:25:28.970+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_test manual__2026-07-24T09:25:02.448058+00:00 [queued]>
+[2026-07-24T09:25:28.971+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 2
+[2026-07-24T09:25:28.979+0000] {taskinstance.py:2879} INFO - Executing <Task(BashOperator): dbt_test> on 2026-07-24 09:25:02.448058+00:00
+[2026-07-24T09:25:28.984+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=880) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-07-24T09:25:28.985+0000] {standard_task_runner.py:72} INFO - Started process 881 to run task
+[2026-07-24T09:25:28.984+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'auto_dw_dbt_pipeline', 'dbt_test', 'manual__2026-07-24T09:25:02.448058+00:00', '--job-id', '16', '--raw', '--subdir', 'DAGS_FOLDER/dbt_pipeline_dag.py', '--cfg-path', '/tmp/tmpgeohl8kg']
+[2026-07-24T09:25:28.985+0000] {standard_task_runner.py:105} INFO - Job 16: Subtask dbt_test
+[2026-07-24T09:25:29.031+0000] {task_command.py:467} INFO - Running <TaskInstance: auto_dw_dbt_pipeline.dbt_test manual__2026-07-24T09:25:02.448058+00:00 [running]> on host 227be5b3855b
+[2026-07-24T09:25:29.090+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-analyst' AIRFLOW_CTX_DAG_ID='auto_dw_dbt_pipeline' AIRFLOW_CTX_TASK_ID='dbt_test' AIRFLOW_CTX_EXECUTION_DATE='2026-07-24T09:25:02.448058+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-07-24T09:25:02.448058+00:00'
+[2026-07-24T09:25:29.091+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-07-24T09:25:29.101+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-07-24T09:25:29.102+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/project/dbt/dbt && dbt test --profiles-dir .']
+[2026-07-24T09:25:29.108+0000] {subprocess.py:86} INFO - Output:
+[2026-07-24T09:25:30.685+0000] {subprocess.py:93} INFO - [0m09:25:30  Running with dbt=1.12.0
+[2026-07-24T09:25:31.500+0000] {subprocess.py:93} INFO - [0m09:25:31  Registered adapter: snowflake=1.9.0
+[2026-07-24T09:25:31.858+0000] {subprocess.py:93} INFO - [0m09:25:31  [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+[2026-07-24T09:25:31.860+0000] {subprocess.py:93} INFO - There are 2 unused configuration paths:
+[2026-07-24T09:25:31.862+0000] {subprocess.py:93} INFO - - models.auto_dw.silver
+[2026-07-24T09:25:31.864+0000] {subprocess.py:93} INFO - - models.auto_dw.staging
+[2026-07-24T09:25:32.047+0000] {subprocess.py:93} INFO - [0m09:25:32  Found 5 models, 1 seed, 4 data tests, 515 macros
+[2026-07-24T09:25:32.051+0000] {subprocess.py:93} INFO - [0m09:25:32
+[2026-07-24T09:25:32.052+0000] {subprocess.py:93} INFO - [0m09:25:32  Concurrency: 4 threads (target='dev')
+[2026-07-24T09:25:32.052+0000] {subprocess.py:93} INFO - [0m09:25:32
+[2026-07-24T09:25:32.684+0000] {subprocess.py:93} INFO - [0m09:25:32  1 of 4 START test not_null_silver_voitures_annee ............................... [RUN]
+[2026-07-24T09:25:32.684+0000] {subprocess.py:93} INFO - [0m09:25:32  2 of 4 START test not_null_silver_voitures_id .................................. [RUN]
+[2026-07-24T09:25:32.684+0000] {subprocess.py:93} INFO - [0m09:25:32  3 of 4 START test not_null_silver_voitures_prix ................................ [RUN]
+[2026-07-24T09:25:32.685+0000] {subprocess.py:93} INFO - [0m09:25:32  4 of 4 START test unique_silver_voitures_id .................................... [RUN]
+[2026-07-24T09:25:33.263+0000] {subprocess.py:93} INFO - [0m09:25:33  3 of 4 PASS not_null_silver_voitures_prix ...................................... [[32mPASS[0m in 0.58s]
+[2026-07-24T09:25:33.266+0000] {subprocess.py:93} INFO - [0m09:25:33  1 of 4 PASS not_null_silver_voitures_annee ..................................... [[32mPASS[0m in 0.58s]
+[2026-07-24T09:25:33.337+0000] {subprocess.py:93} INFO - [0m09:25:33  2 of 4 PASS not_null_silver_voitures_id ........................................ [[32mPASS[0m in 0.65s]
+[2026-07-24T09:25:33.593+0000] {subprocess.py:93} INFO - [0m09:25:33  4 of 4 PASS unique_silver_voitures_id .......................................... [[32mPASS[0m in 0.91s]
+[2026-07-24T09:25:34.793+0000] {subprocess.py:93} INFO - [0m09:25:34
+[2026-07-24T09:25:34.794+0000] {subprocess.py:93} INFO - [0m09:25:34  Finished running 4 data tests in 0 hours 0 minutes and 2.74 seconds (2.74s).
+[2026-07-24T09:25:34.854+0000] {subprocess.py:93} INFO - [0m09:25:34
+[2026-07-24T09:25:34.854+0000] {subprocess.py:93} INFO - [0m09:25:34  [32mCompleted successfully[0m
+[2026-07-24T09:25:34.855+0000] {subprocess.py:93} INFO - [0m09:25:34
+[2026-07-24T09:25:34.855+0000] {subprocess.py:93} INFO - [0m09:25:34  Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=4
+[2026-07-24T09:25:35.665+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-07-24T09:25:35.685+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-07-24T09:25:35.685+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=auto_dw_dbt_pipeline, task_id=dbt_test, run_id=manual__2026-07-24T09:25:02.448058+00:00, execution_date=20260724T092502, start_date=20260724T092528, end_date=20260724T092535
+[2026-07-24T09:25:35.710+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-07-24T09:25:35.727+0000] {taskinstance.py:3891} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-07-24T09:25:35.729+0000] {local_task_job_runner.py:240} INFO - ::endgroup::

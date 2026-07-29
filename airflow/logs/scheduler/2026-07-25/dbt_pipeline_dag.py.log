@@ -1,0 +1,196 @@
+[2026-07-25T00:24:35.725+0000] {processor.py:186} INFO - Started process (PID=3805) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T00:24:35.726+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T00:24:35.729+0000] {logging_mixin.py:190} INFO - [2026-07-25T00:24:35.729+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T00:24:35.763+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T00:24:35.797+0000] {logging_mixin.py:190} INFO - [2026-07-25T00:24:35.796+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T00:24:35.820+0000] {logging_mixin.py:190} INFO - [2026-07-25T00:24:35.820+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T00:24:35.838+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.119 seconds
+[2026-07-25T01:12:09.224+0000] {processor.py:186} INFO - Started process (PID=3843) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T01:12:09.230+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T01:12:09.242+0000] {logging_mixin.py:190} INFO - [2026-07-25T01:12:09.241+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T01:12:09.425+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T01:12:09.467+0000] {logging_mixin.py:190} INFO - [2026-07-25T01:12:09.467+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T01:12:09.492+0000] {logging_mixin.py:190} INFO - [2026-07-25T01:12:09.492+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T01:12:09.510+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.300 seconds
+[2026-07-25T02:46:49.578+0000] {processor.py:186} INFO - Started process (PID=3882) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T02:46:49.580+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T02:46:49.598+0000] {logging_mixin.py:190} INFO - [2026-07-25T02:46:49.598+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T02:46:50.547+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T02:46:50.609+0000] {logging_mixin.py:190} INFO - [2026-07-25T02:46:50.609+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T02:46:50.637+0000] {logging_mixin.py:190} INFO - [2026-07-25T02:46:50.636+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T02:46:50.695+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 1.124 seconds
+[2026-07-25T04:03:26.906+0000] {processor.py:186} INFO - Started process (PID=3919) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T04:03:26.919+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T04:03:26.937+0000] {logging_mixin.py:190} INFO - [2026-07-25T04:03:26.937+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T04:03:27.324+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T04:03:27.374+0000] {logging_mixin.py:190} INFO - [2026-07-25T04:03:27.373+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T04:03:27.405+0000] {logging_mixin.py:190} INFO - [2026-07-25T04:03:27.404+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T04:03:27.433+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.534 seconds
+[2026-07-25T05:16:46.074+0000] {processor.py:186} INFO - Started process (PID=3924) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T05:16:46.076+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T05:16:46.080+0000] {logging_mixin.py:190} INFO - [2026-07-25T05:16:46.080+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T05:16:46.136+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T05:16:46.168+0000] {logging_mixin.py:190} INFO - [2026-07-25T05:16:46.167+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T05:16:46.198+0000] {logging_mixin.py:190} INFO - [2026-07-25T05:16:46.198+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T05:16:46.216+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.149 seconds
+[2026-07-25T06:22:59.368+0000] {processor.py:186} INFO - Started process (PID=3929) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T06:22:59.370+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T06:22:59.373+0000] {logging_mixin.py:190} INFO - [2026-07-25T06:22:59.372+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T06:22:59.398+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T06:22:59.429+0000] {logging_mixin.py:190} INFO - [2026-07-25T06:22:59.429+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T06:22:59.450+0000] {logging_mixin.py:190} INFO - [2026-07-25T06:22:59.450+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T06:22:59.470+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.106 seconds
+[2026-07-25T08:09:50.022+0000] {processor.py:186} INFO - Started process (PID=3934) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T08:09:50.033+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T08:09:50.043+0000] {logging_mixin.py:190} INFO - [2026-07-25T08:09:50.043+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T08:09:50.190+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T08:09:50.237+0000] {logging_mixin.py:190} INFO - [2026-07-25T08:09:50.237+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T08:09:50.266+0000] {logging_mixin.py:190} INFO - [2026-07-25T08:09:50.265+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T08:09:50.318+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.304 seconds
+[2026-07-25T08:13:02.580+0000] {processor.py:186} INFO - Started process (PID=3939) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T08:13:02.592+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T08:13:02.608+0000] {logging_mixin.py:190} INFO - [2026-07-25T08:13:02.607+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T08:13:02.897+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T08:13:02.933+0000] {logging_mixin.py:190} INFO - [2026-07-25T08:13:02.932+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T08:13:02.958+0000] {logging_mixin.py:190} INFO - [2026-07-25T08:13:02.957+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T08:13:02.998+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.428 seconds
+[2026-07-25T09:47:40.649+0000] {processor.py:186} INFO - Started process (PID=3944) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T09:47:40.660+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T09:47:40.670+0000] {logging_mixin.py:190} INFO - [2026-07-25T09:47:40.669+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T09:47:40.892+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T09:47:40.930+0000] {logging_mixin.py:190} INFO - [2026-07-25T09:47:40.930+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T09:47:40.957+0000] {logging_mixin.py:190} INFO - [2026-07-25T09:47:40.957+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T09:47:41.039+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.404 seconds
+[2026-07-25T10:41:32.754+0000] {processor.py:186} INFO - Started process (PID=3949) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T10:41:32.758+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T10:41:32.763+0000] {logging_mixin.py:190} INFO - [2026-07-25T10:41:32.763+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T10:41:32.890+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T10:41:32.925+0000] {logging_mixin.py:190} INFO - [2026-07-25T10:41:32.924+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T10:41:32.956+0000] {logging_mixin.py:190} INFO - [2026-07-25T10:41:32.956+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T10:41:32.983+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.237 seconds
+[2026-07-25T11:59:01.750+0000] {processor.py:186} INFO - Started process (PID=3954) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T11:59:01.753+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T11:59:01.755+0000] {logging_mixin.py:190} INFO - [2026-07-25T11:59:01.755+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T11:59:01.799+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T11:59:01.841+0000] {logging_mixin.py:190} INFO - [2026-07-25T11:59:01.841+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T11:59:01.865+0000] {logging_mixin.py:190} INFO - [2026-07-25T11:59:01.865+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T11:59:01.884+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.142 seconds
+[2026-07-25T13:44:49.251+0000] {processor.py:186} INFO - Started process (PID=3959) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T13:44:49.252+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T13:44:49.255+0000] {logging_mixin.py:190} INFO - [2026-07-25T13:44:49.254+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T13:44:49.285+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T13:44:49.311+0000] {logging_mixin.py:190} INFO - [2026-07-25T13:44:49.311+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T13:44:49.335+0000] {logging_mixin.py:190} INFO - [2026-07-25T13:44:49.334+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T13:44:49.356+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.113 seconds
+[2026-07-25T14:31:35.553+0000] {processor.py:186} INFO - Started process (PID=3964) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T14:31:35.555+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T14:31:35.558+0000] {logging_mixin.py:190} INFO - [2026-07-25T14:31:35.557+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T14:31:35.590+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T14:31:35.623+0000] {logging_mixin.py:190} INFO - [2026-07-25T14:31:35.623+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T14:31:35.650+0000] {logging_mixin.py:190} INFO - [2026-07-25T14:31:35.650+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T14:31:35.674+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.127 seconds
+[2026-07-25T14:47:26.091+0000] {processor.py:186} INFO - Started process (PID=3969) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T14:47:26.092+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T14:47:26.094+0000] {logging_mixin.py:190} INFO - [2026-07-25T14:47:26.094+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T14:47:26.126+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T14:47:26.154+0000] {logging_mixin.py:190} INFO - [2026-07-25T14:47:26.154+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T14:47:26.172+0000] {logging_mixin.py:190} INFO - [2026-07-25T14:47:26.172+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T14:47:26.187+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.101 seconds
+[2026-07-25T15:27:31.842+0000] {processor.py:186} INFO - Started process (PID=3974) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:27:31.847+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T15:27:31.856+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:27:31.855+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:27:31.975+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:27:32.005+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:27:32.005+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T15:27:32.034+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:27:32.034+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T15:27:32.055+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.223 seconds
+[2026-07-25T15:42:36.854+0000] {processor.py:186} INFO - Started process (PID=3979) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:42:36.855+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T15:42:36.857+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:42:36.857+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:42:36.873+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:42:36.895+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:42:36.895+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T15:42:36.912+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:42:36.912+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T15:42:36.926+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.077 seconds
+[2026-07-25T15:43:07.064+0000] {processor.py:186} INFO - Started process (PID=3984) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:43:07.065+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T15:43:07.067+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:43:07.067+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:43:07.082+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:43:07.102+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:43:07.102+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T15:43:07.119+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:43:07.119+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T15:43:07.133+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.073 seconds
+[2026-07-25T15:43:37.406+0000] {processor.py:186} INFO - Started process (PID=3989) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:43:37.407+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T15:43:37.408+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:43:37.408+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:43:37.422+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:43:37.442+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:43:37.442+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T15:43:37.458+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:43:37.458+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T15:43:37.471+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.069 seconds
+[2026-07-25T15:44:07.761+0000] {processor.py:186} INFO - Started process (PID=3994) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:44:07.762+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T15:44:07.764+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:44:07.763+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:44:07.777+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T15:44:07.796+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:44:07.796+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T15:44:07.814+0000] {logging_mixin.py:190} INFO - [2026-07-25T15:44:07.814+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T15:44:07.828+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.072 seconds
+[2026-07-25T16:27:37.634+0000] {processor.py:186} INFO - Started process (PID=3999) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T16:27:37.637+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T16:27:37.640+0000] {logging_mixin.py:190} INFO - [2026-07-25T16:27:37.640+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T16:27:37.696+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T16:27:37.736+0000] {logging_mixin.py:190} INFO - [2026-07-25T16:27:37.735+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T16:27:37.760+0000] {logging_mixin.py:190} INFO - [2026-07-25T16:27:37.760+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T16:27:37.777+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.152 seconds
+[2026-07-25T17:33:44.075+0000] {processor.py:186} INFO - Started process (PID=4004) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T17:33:44.078+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T17:33:44.083+0000] {logging_mixin.py:190} INFO - [2026-07-25T17:33:44.082+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T17:33:44.158+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T17:33:44.185+0000] {logging_mixin.py:190} INFO - [2026-07-25T17:33:44.185+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T17:33:44.208+0000] {logging_mixin.py:190} INFO - [2026-07-25T17:33:44.208+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T17:33:44.234+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.164 seconds
+[2026-07-25T18:49:43.545+0000] {processor.py:186} INFO - Started process (PID=4009) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T18:49:43.553+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T18:49:43.560+0000] {logging_mixin.py:190} INFO - [2026-07-25T18:49:43.559+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T18:49:43.831+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T18:49:43.867+0000] {logging_mixin.py:190} INFO - [2026-07-25T18:49:43.867+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T18:49:43.897+0000] {logging_mixin.py:190} INFO - [2026-07-25T18:49:43.897+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T18:49:43.923+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.385 seconds
+[2026-07-25T20:35:06.971+0000] {processor.py:186} INFO - Started process (PID=4014) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T20:35:06.977+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T20:35:06.981+0000] {logging_mixin.py:190} INFO - [2026-07-25T20:35:06.980+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T20:35:07.028+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T20:35:07.053+0000] {logging_mixin.py:190} INFO - [2026-07-25T20:35:07.053+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T20:35:07.080+0000] {logging_mixin.py:190} INFO - [2026-07-25T20:35:07.079+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T20:35:07.099+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.133 seconds
+[2026-07-25T21:21:59.291+0000] {processor.py:186} INFO - Started process (PID=4019) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T21:21:59.294+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T21:21:59.300+0000] {logging_mixin.py:190} INFO - [2026-07-25T21:21:59.299+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T21:21:59.336+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T21:21:59.361+0000] {logging_mixin.py:190} INFO - [2026-07-25T21:21:59.361+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T21:21:59.383+0000] {logging_mixin.py:190} INFO - [2026-07-25T21:21:59.383+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T21:21:59.404+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.122 seconds
+[2026-07-25T21:30:06.974+0000] {processor.py:186} INFO - Started process (PID=4024) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T21:30:06.986+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T21:30:07.004+0000] {logging_mixin.py:190} INFO - [2026-07-25T21:30:07.003+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T21:30:07.139+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T21:30:07.169+0000] {logging_mixin.py:190} INFO - [2026-07-25T21:30:07.168+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T21:30:07.191+0000] {logging_mixin.py:190} INFO - [2026-07-25T21:30:07.191+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T21:30:07.210+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.253 seconds
+[2026-07-25T22:56:03.072+0000] {processor.py:186} INFO - Started process (PID=4029) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T22:56:03.079+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T22:56:03.085+0000] {logging_mixin.py:190} INFO - [2026-07-25T22:56:03.084+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T22:56:03.147+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T22:56:03.174+0000] {logging_mixin.py:190} INFO - [2026-07-25T22:56:03.174+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T22:56:03.198+0000] {logging_mixin.py:190} INFO - [2026-07-25T22:56:03.198+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T22:56:03.233+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.167 seconds
+[2026-07-25T23:37:08.084+0000] {processor.py:186} INFO - Started process (PID=4034) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T23:37:08.085+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T23:37:08.088+0000] {logging_mixin.py:190} INFO - [2026-07-25T23:37:08.088+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T23:37:08.126+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T23:37:08.158+0000] {logging_mixin.py:190} INFO - [2026-07-25T23:37:08.157+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T23:37:08.189+0000] {logging_mixin.py:190} INFO - [2026-07-25T23:37:08.189+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T23:37:08.214+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.135 seconds
+[2026-07-25T23:37:38.394+0000] {processor.py:186} INFO - Started process (PID=4039) to work on /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T23:37:38.395+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dbt_pipeline_dag.py for tasks to queue
+[2026-07-25T23:37:38.397+0000] {logging_mixin.py:190} INFO - [2026-07-25T23:37:38.397+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T23:37:38.417+0000] {processor.py:925} INFO - DAG(s) 'auto_dw_dbt_pipeline' retrieved from /opt/airflow/dags/dbt_pipeline_dag.py
+[2026-07-25T23:37:38.438+0000] {logging_mixin.py:190} INFO - [2026-07-25T23:37:38.438+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-07-25T23:37:38.456+0000] {logging_mixin.py:190} INFO - [2026-07-25T23:37:38.456+0000] {dag.py:4138} INFO - Setting next_dagrun for auto_dw_dbt_pipeline to 2026-07-25 00:00:00+00:00, run_after=2026-07-26 00:00:00+00:00
+[2026-07-25T23:37:38.469+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dbt_pipeline_dag.py took 0.079 seconds

@@ -1,0 +1,32 @@
+name: 'auto_dw'
+version: '1.0.0'
+config-version: 2
+
+profile: 'auto_dw'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  auto_dw:
+    +schema: BRONZE
+    +quote_columns: true
+
+models:
+  auto_dw:
+    staging:
+      +schema: SILVER
+      +materialized: view
+    silver:
+      +schema: SILVER
+      +materialized: table
+    gold:
+      +schema: GOLD
+      +materialized: table

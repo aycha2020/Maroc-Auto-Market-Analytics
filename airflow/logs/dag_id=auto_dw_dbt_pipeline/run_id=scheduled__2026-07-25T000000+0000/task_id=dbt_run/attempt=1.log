@@ -1,0 +1,48 @@
+[2026-07-26T01:51:42.751+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-07-26T01:51:42.763+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_run scheduled__2026-07-25T00:00:00+00:00 [queued]>
+[2026-07-26T01:51:42.769+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_run scheduled__2026-07-25T00:00:00+00:00 [queued]>
+[2026-07-26T01:51:42.770+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 2
+[2026-07-26T01:51:42.780+0000] {taskinstance.py:2879} INFO - Executing <Task(BashOperator): dbt_run> on 2026-07-25 00:00:00+00:00
+[2026-07-26T01:51:42.787+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=4097) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-07-26T01:51:42.787+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'auto_dw_dbt_pipeline', 'dbt_run', 'scheduled__2026-07-25T00:00:00+00:00', '--job-id', '21', '--raw', '--subdir', 'DAGS_FOLDER/dbt_pipeline_dag.py', '--cfg-path', '/tmp/tmp_zol1eht']
+[2026-07-26T01:51:42.789+0000] {standard_task_runner.py:72} INFO - Started process 4098 to run task
+[2026-07-26T01:51:42.790+0000] {standard_task_runner.py:105} INFO - Job 21: Subtask dbt_run
+[2026-07-26T01:51:42.834+0000] {task_command.py:467} INFO - Running <TaskInstance: auto_dw_dbt_pipeline.dbt_run scheduled__2026-07-25T00:00:00+00:00 [running]> on host 227be5b3855b
+[2026-07-26T01:51:42.898+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-analyst' AIRFLOW_CTX_DAG_ID='auto_dw_dbt_pipeline' AIRFLOW_CTX_TASK_ID='dbt_run' AIRFLOW_CTX_EXECUTION_DATE='2026-07-25T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-07-25T00:00:00+00:00'
+[2026-07-26T01:51:42.899+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-07-26T01:51:42.909+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-07-26T01:51:42.910+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/project/dbt/dbt && dbt run --profiles-dir .']
+[2026-07-26T01:51:42.917+0000] {subprocess.py:86} INFO - Output:
+[2026-07-26T01:51:44.500+0000] {subprocess.py:93} INFO - [0m01:51:44  Running with dbt=1.12.0
+[2026-07-26T01:51:45.306+0000] {subprocess.py:93} INFO - [0m01:51:45  Registered adapter: snowflake=1.9.0
+[2026-07-26T01:51:46.403+0000] {subprocess.py:93} INFO - [0m01:51:46  [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+[2026-07-26T01:51:46.403+0000] {subprocess.py:93} INFO - There are 2 unused configuration paths:
+[2026-07-26T01:51:46.404+0000] {subprocess.py:93} INFO - - models.auto_dw.silver
+[2026-07-26T01:51:46.404+0000] {subprocess.py:93} INFO - - models.auto_dw.staging
+[2026-07-26T01:51:46.602+0000] {subprocess.py:93} INFO - [0m01:51:46  Found 5 models, 1 seed, 4 data tests, 515 macros
+[2026-07-26T01:51:46.606+0000] {subprocess.py:93} INFO - [0m01:51:46
+[2026-07-26T01:51:46.608+0000] {subprocess.py:93} INFO - [0m01:51:46  Concurrency: 4 threads (target='dev')
+[2026-07-26T01:51:46.610+0000] {subprocess.py:93} INFO - [0m01:51:46
+[2026-07-26T01:51:48.637+0000] {subprocess.py:93} INFO - [0m01:51:48  1 of 5 START sql view model SILVER.stg_voitures ................................ [RUN]
+[2026-07-26T01:51:49.077+0000] {subprocess.py:93} INFO - [0m01:51:49  1 of 5 OK created sql view model SILVER.stg_voitures ........................... [[32mSUCCESS 1[0m in 0.44s]
+[2026-07-26T01:51:49.080+0000] {subprocess.py:93} INFO - [0m01:51:49  2 of 5 START sql view model SILVER.silver_voitures ............................. [RUN]
+[2026-07-26T01:51:49.528+0000] {subprocess.py:93} INFO - [0m01:51:49  2 of 5 OK created sql view model SILVER.silver_voitures ........................ [[32mSUCCESS 1[0m in 0.44s]
+[2026-07-26T01:51:49.534+0000] {subprocess.py:93} INFO - [0m01:51:49  3 of 5 START sql table model GOLD.gold_kpi_marque .............................. [RUN]
+[2026-07-26T01:51:49.535+0000] {subprocess.py:93} INFO - [0m01:51:49  4 of 5 START sql table model GOLD.gold_kpi_ville ............................... [RUN]
+[2026-07-26T01:51:49.537+0000] {subprocess.py:93} INFO - [0m01:51:49  5 of 5 START sql table model GOLD.gold_tendance_mensuelle ...................... [RUN]
+[2026-07-26T02:50:07.431+0000] {subprocess.py:93} INFO - [0m02:50:07  3 of 5 OK created sql table model GOLD.gold_kpi_marque ......................... [[32mSUCCESS 1[0m in 3497.74s]
+[2026-07-26T02:50:07.466+0000] {subprocess.py:93} INFO - [0m02:50:07  4 of 5 OK created sql table model GOLD.gold_kpi_ville .......................... [[32mSUCCESS 1[0m in 3497.81s]
+[2026-07-26T02:50:07.506+0000] {subprocess.py:93} INFO - [0m02:50:07  5 of 5 OK created sql table model GOLD.gold_tendance_mensuelle ................. [[32mSUCCESS 1[0m in 3497.86s]
+[2026-07-26T02:50:10.157+0000] {job.py:229} INFO - Heartbeat recovered after 3502.25 seconds
+[2026-07-26T02:50:10.465+0000] {subprocess.py:93} INFO - [0m02:50:10
+[2026-07-26T02:50:10.466+0000] {subprocess.py:93} INFO - [0m02:50:10  Finished running 3 table models, 2 view models in 0 hours 58 minutes and 23.86 seconds (3503.86s).
+[2026-07-26T02:50:10.557+0000] {subprocess.py:93} INFO - [0m02:50:10
+[2026-07-26T02:50:10.558+0000] {subprocess.py:93} INFO - [0m02:50:10  [32mCompleted successfully[0m
+[2026-07-26T02:50:10.560+0000] {subprocess.py:93} INFO - [0m02:50:10
+[2026-07-26T02:50:10.560+0000] {subprocess.py:93} INFO - [0m02:50:10  Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[2026-07-26T02:50:12.250+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-07-26T02:50:12.272+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-07-26T02:50:12.273+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=auto_dw_dbt_pipeline, task_id=dbt_run, run_id=scheduled__2026-07-25T00:00:00+00:00, execution_date=20260725T000000, start_date=20260726T015142, end_date=20260726T025012
+[2026-07-26T02:50:12.308+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-07-26T02:50:12.332+0000] {taskinstance.py:3891} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-07-26T02:50:12.334+0000] {local_task_job_runner.py:240} INFO - ::endgroup::

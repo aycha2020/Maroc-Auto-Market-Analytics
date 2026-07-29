@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: gold_kpi_marque
+    description: "KPI agrégés par marque de véhicule — utilisé pour les graphiques du dashboard (comparaison marques)."
+  - name: gold_kpi_ville
+    description: "KPI agrégés par ville — analyse du marché local."
+  - name: gold_tendance_mensuelle
+    description: "Évolution mensuelle du volume d'annonces et du prix moyen — utilisé pour le graphique de tendance."

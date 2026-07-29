@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: silver_voitures
+    description: "Dataset véhicules nettoyé : dédupliqué, valeurs manquantes traitées, typé, enrichi."
+    columns:
+      - name: id
+        tests:
+          - unique
+          - not_null
+      - name: prix
+        tests:
+          - not_null
+      - name: annee
+        tests:
+          - not_null

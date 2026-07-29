@@ -1,0 +1,13 @@
+auto_dw:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: jkzakiv-zh90735
+      user: AISHAHBB
+      password: "Aishahbb12345@"
+      role: ACCOUNTADMIN
+      database: AUTO_DW
+      warehouse: COMPUTE_WH
+      schema: SILVER
+      threads: 4
