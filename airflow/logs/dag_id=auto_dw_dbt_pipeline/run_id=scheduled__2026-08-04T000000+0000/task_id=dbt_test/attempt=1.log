@@ -1,0 +1,47 @@
+[2026-08-05T03:44:17.079+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-08-05T03:44:17.097+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_test scheduled__2026-08-04T00:00:00+00:00 [queued]>
+[2026-08-05T03:44:17.108+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_test scheduled__2026-08-04T00:00:00+00:00 [queued]>
+[2026-08-05T03:44:17.108+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 2
+[2026-08-05T03:44:17.122+0000] {taskinstance.py:2879} INFO - Executing <Task(BashOperator): dbt_test> on 2026-08-04 00:00:00+00:00
+[2026-08-05T03:44:17.132+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'auto_dw_dbt_pipeline', 'dbt_test', 'scheduled__2026-08-04T00:00:00+00:00', '--job-id', '52', '--raw', '--subdir', 'DAGS_FOLDER/dbt_pipeline_dag.py', '--cfg-path', '/tmp/tmpb_is1wzq']
+[2026-08-05T03:44:17.137+0000] {standard_task_runner.py:105} INFO - Job 52: Subtask dbt_test
+[2026-08-05T03:44:17.152+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=20721) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-08-05T03:44:17.153+0000] {standard_task_runner.py:72} INFO - Started process 20727 to run task
+[2026-08-05T03:44:17.202+0000] {task_command.py:467} INFO - Running <TaskInstance: auto_dw_dbt_pipeline.dbt_test scheduled__2026-08-04T00:00:00+00:00 [running]> on host 227be5b3855b
+[2026-08-05T03:44:17.282+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-analyst' AIRFLOW_CTX_DAG_ID='auto_dw_dbt_pipeline' AIRFLOW_CTX_TASK_ID='dbt_test' AIRFLOW_CTX_EXECUTION_DATE='2026-08-04T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-08-04T00:00:00+00:00'
+[2026-08-05T03:44:17.282+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-08-05T03:44:17.295+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-08-05T03:44:17.297+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/project/dbt/dbt && dbt test --profiles-dir .']
+[2026-08-05T03:44:17.307+0000] {subprocess.py:86} INFO - Output:
+[2026-08-05T03:44:19.253+0000] {subprocess.py:93} INFO - [0m03:44:19  Running with dbt=1.12.0
+[2026-08-05T03:44:20.013+0000] {subprocess.py:93} INFO - [0m03:44:20  Registered adapter: snowflake=1.9.0
+[2026-08-05T03:44:20.355+0000] {subprocess.py:93} INFO - [0m03:44:20  [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+[2026-08-05T03:44:20.356+0000] {subprocess.py:93} INFO - There are 1 unused configuration paths:
+[2026-08-05T03:44:20.356+0000] {subprocess.py:93} INFO - - models.auto_dw.staging
+[2026-08-05T03:44:20.534+0000] {subprocess.py:93} INFO - [0m03:44:20  Found 1 seed, 5 models, 4 data tests, 515 macros
+[2026-08-05T03:44:20.536+0000] {subprocess.py:93} INFO - [0m03:44:20
+[2026-08-05T03:44:20.537+0000] {subprocess.py:93} INFO - [0m03:44:20  Concurrency: 4 threads (target='dev')
+[2026-08-05T03:44:20.538+0000] {subprocess.py:93} INFO - [0m03:44:20
+[2026-08-05T03:44:28.820+0000] {subprocess.py:93} INFO - WARNING:snowflake.connector.vendored.urllib3.connectionpool:Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<snowflake.connector.vendored.urllib3.connection.HTTPSConnection object at 0x732b6dbdc6b0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /session/v1/login-request?request_id=9490d24b-7b4f-4404-b31a-ff4878d1f490&databaseName=AUTO_DW&schemaName=SILVER&warehouse=COMPUTE_WH&roleName=ACCOUNTADMIN&request_guid=906b3d20-6b64-4cfd-9f5b-5e2aee7dcb96
+[2026-08-05T03:44:28.821+0000] {subprocess.py:93} INFO - WARNING:snowflake.connector.vendored.urllib3.connectionpool:Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<snowflake.connector.vendored.urllib3.connection.HTTPSConnection object at 0x732b6dbc5d90>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /session/v1/login-request?request_id=59c88687-6ce7-44a0-bedf-abe2d52ebecb&databaseName=AUTO_DW&schemaName=SILVER&warehouse=COMPUTE_WH&roleName=ACCOUNTADMIN&request_guid=9a6e3f51-f189-4df7-b41f-ae97224ef38b
+[2026-08-05T03:44:28.822+0000] {subprocess.py:93} INFO - WARNING:snowflake.connector.vendored.urllib3.connectionpool:Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<snowflake.connector.vendored.urllib3.connection.HTTPSConnection object at 0x732b6dbdd250>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /session/v1/login-request?request_id=5cdacf8a-ea91-4fa4-bb71-01ab815b81a6&databaseName=AUTO_DW&schemaName=SILVER&warehouse=COMPUTE_WH&roleName=ACCOUNTADMIN&request_guid=19418e33-1977-4f22-b160-1e82f49803cf
+[2026-08-05T03:44:35.675+0000] {subprocess.py:93} INFO - [0m03:44:35  1 of 4 START test not_null_silver_voitures_annee ............................... [RUN]
+[2026-08-05T03:44:35.676+0000] {subprocess.py:93} INFO - [0m03:44:35  2 of 4 START test not_null_silver_voitures_id .................................. [RUN]
+[2026-08-05T03:44:35.677+0000] {subprocess.py:93} INFO - [0m03:44:35  3 of 4 START test not_null_silver_voitures_prix ................................ [RUN]
+[2026-08-05T03:44:35.677+0000] {subprocess.py:93} INFO - [0m03:44:35  4 of 4 START test unique_silver_voitures_id .................................... [RUN]
+[2026-08-05T03:44:36.373+0000] {subprocess.py:93} INFO - [0m03:44:36  1 of 4 PASS not_null_silver_voitures_annee ..................................... [[32mPASS[0m in 0.69s]
+[2026-08-05T03:44:36.374+0000] {subprocess.py:93} INFO - [0m03:44:36  2 of 4 PASS not_null_silver_voitures_id ........................................ [[32mPASS[0m in 0.70s]
+[2026-08-05T03:44:36.376+0000] {subprocess.py:93} INFO - [0m03:44:36  3 of 4 PASS not_null_silver_voitures_prix ...................................... [[32mPASS[0m in 0.70s]
+[2026-08-05T03:44:36.476+0000] {subprocess.py:93} INFO - [0m03:44:36  4 of 4 PASS unique_silver_voitures_id .......................................... [[32mPASS[0m in 0.80s]
+[2026-08-05T03:44:37.065+0000] {subprocess.py:93} INFO - [0m03:44:37
+[2026-08-05T03:44:37.066+0000] {subprocess.py:93} INFO - [0m03:44:37  Finished running 4 data tests in 0 hours 0 minutes and 16.53 seconds (16.53s).
+[2026-08-05T03:44:37.135+0000] {subprocess.py:93} INFO - [0m03:44:37
+[2026-08-05T03:44:37.136+0000] {subprocess.py:93} INFO - [0m03:44:37  [32mCompleted successfully[0m
+[2026-08-05T03:44:37.136+0000] {subprocess.py:93} INFO - [0m03:44:37
+[2026-08-05T03:44:37.137+0000] {subprocess.py:93} INFO - [0m03:44:37  Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=4
+[2026-08-05T04:50:33.045+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-08-05T04:50:33.081+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-08-05T04:50:33.088+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=auto_dw_dbt_pipeline, task_id=dbt_test, run_id=scheduled__2026-08-04T00:00:00+00:00, execution_date=20260804T000000, start_date=20260805T034417, end_date=20260805T045033
+[2026-08-05T04:50:33.115+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-08-05T04:50:33.136+0000] {taskinstance.py:3891} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-08-05T04:50:33.140+0000] {local_task_job_runner.py:240} INFO - ::endgroup::

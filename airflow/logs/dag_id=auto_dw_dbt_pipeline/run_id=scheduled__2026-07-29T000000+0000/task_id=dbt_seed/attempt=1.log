@@ -1,0 +1,109 @@
+[2026-07-30T00:22:26.219+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-07-30T00:22:26.258+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_seed scheduled__2026-07-29T00:00:00+00:00 [queued]>
+[2026-07-30T00:22:26.278+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_seed scheduled__2026-07-29T00:00:00+00:00 [queued]>
+[2026-07-30T00:22:26.283+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 2
+[2026-07-30T00:22:26.304+0000] {taskinstance.py:2879} INFO - Executing <Task(BashOperator): dbt_seed> on 2026-07-29 00:00:00+00:00
+[2026-07-30T00:22:26.320+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=14547) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-07-30T00:22:26.320+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'auto_dw_dbt_pipeline', 'dbt_seed', 'scheduled__2026-07-29T00:00:00+00:00', '--job-id', '32', '--raw', '--subdir', 'DAGS_FOLDER/dbt_pipeline_dag.py', '--cfg-path', '/tmp/tmpuvf9gpc1']
+[2026-07-30T00:22:26.324+0000] {standard_task_runner.py:72} INFO - Started process 14553 to run task
+[2026-07-30T00:22:26.328+0000] {standard_task_runner.py:105} INFO - Job 32: Subtask dbt_seed
+[2026-07-30T00:22:26.432+0000] {task_command.py:467} INFO - Running <TaskInstance: auto_dw_dbt_pipeline.dbt_seed scheduled__2026-07-29T00:00:00+00:00 [running]> on host 227be5b3855b
+[2026-07-30T00:22:26.569+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-analyst' AIRFLOW_CTX_DAG_ID='auto_dw_dbt_pipeline' AIRFLOW_CTX_TASK_ID='dbt_seed' AIRFLOW_CTX_EXECUTION_DATE='2026-07-29T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-07-29T00:00:00+00:00'
+[2026-07-30T00:22:26.576+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-07-30T00:22:26.644+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-07-30T00:22:26.650+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/project/dbt/dbt && dbt seed --profiles-dir .']
+[2026-07-30T00:22:26.667+0000] {subprocess.py:86} INFO - Output:
+[2026-07-30T00:22:29.806+0000] {subprocess.py:93} INFO - [0m00:22:29  Running with dbt=1.12.0
+[2026-07-30T00:22:31.424+0000] {subprocess.py:93} INFO - [0m00:22:31  Registered adapter: snowflake=1.9.0
+[2026-07-30T00:22:32.419+0000] {subprocess.py:93} INFO - [0m00:22:32  [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+[2026-07-30T00:22:32.420+0000] {subprocess.py:93} INFO - There are 1 unused configuration paths:
+[2026-07-30T00:22:32.420+0000] {subprocess.py:93} INFO - - models.auto_dw.staging
+[2026-07-30T00:22:32.681+0000] {subprocess.py:93} INFO - [0m00:22:32  Found 1 seed, 5 models, 4 data tests, 515 macros
+[2026-07-30T00:22:32.686+0000] {subprocess.py:93} INFO - [0m00:22:32
+[2026-07-30T00:22:32.687+0000] {subprocess.py:93} INFO - [0m00:22:32  Concurrency: 4 threads (target='dev')
+[2026-07-30T00:22:32.688+0000] {subprocess.py:93} INFO - [0m00:22:32
+[2026-07-30T00:22:37.454+0000] {subprocess.py:93} INFO - [0m00:22:37  1 of 1 START seed file BRONZE.cars_dirty ....................................... [RUN]
+[2026-07-30T01:35:31.525+0000] {subprocess.py:93} INFO - [0m01:35:31  1 of 1 ERROR loading seed file BRONZE.cars_dirty ............................... [[31mERROR[0m in 4374.04s]
+[2026-07-30T01:35:34.460+0000] {job.py:229} INFO - Heartbeat recovered after 4378.01 seconds
+[2026-07-30T01:35:35.374+0000] {subprocess.py:93} INFO - [0m01:35:35
+[2026-07-30T01:35:35.375+0000] {subprocess.py:93} INFO - [0m01:35:35  Finished running 1 seed in 1 hours 13 minutes and 2.68 seconds (4382.69s).
+[2026-07-30T01:35:35.472+0000] {subprocess.py:93} INFO - [0m01:35:35
+[2026-07-30T01:35:35.473+0000] {subprocess.py:93} INFO - [0m01:35:35  [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[2026-07-30T01:35:35.476+0000] {subprocess.py:93} INFO - [0m01:35:35
+[2026-07-30T01:35:35.477+0000] {subprocess.py:93} INFO - [0m01:35:35  [[31mERROR[0m]: in seed cars_dirty (seeds/cars_dirty.csv)
+[2026-07-30T01:35:35.479+0000] {subprocess.py:93} INFO - [0m01:35:35    Runtime Error in seed cars_dirty (seeds/cars_dirty.csv)
+[2026-07-30T01:35:35.479+0000] {subprocess.py:93} INFO -   ("Connection broken: InvalidChunkLength(got length b'', 0 bytes read)", InvalidChunkLength(got length b'', 0 bytes read))
+[2026-07-30T01:35:35.479+0000] {subprocess.py:93} INFO - [0m01:35:35
+[2026-07-30T01:35:35.480+0000] {subprocess.py:93} INFO - [0m01:35:35  Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[2026-07-30T01:35:36.689+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-07-30T01:35:36.702+0000] {taskinstance.py:3301} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 406, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 249, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-07-30T01:35:36.715+0000] {taskinstance.py:1225} INFO - Marking task as UP_FOR_RETRY. dag_id=auto_dw_dbt_pipeline, task_id=dbt_seed, run_id=scheduled__2026-07-29T00:00:00+00:00, execution_date=20260729T000000, start_date=20260730T002226, end_date=20260730T013536
+[2026-07-30T01:35:36.725+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-07-30T01:35:36.725+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 32 for task dbt_seed (Bash command failed. The command returned a non-zero exit code 1.; 14553)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 115, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 2995, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 273, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3149, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3173, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 406, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 249, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-07-30T01:35:36.749+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 1
+[2026-07-30T01:35:36.767+0000] {taskinstance.py:3891} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-07-30T01:35:36.768+0000] {local_task_job_runner.py:240} INFO - ::endgroup::

@@ -1,0 +1,39 @@
+[2026-08-05T00:28:29.091+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-08-05T00:28:29.127+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_seed scheduled__2026-08-04T00:00:00+00:00 [queued]>
+[2026-08-05T00:28:29.147+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_seed scheduled__2026-08-04T00:00:00+00:00 [queued]>
+[2026-08-05T00:28:29.148+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 2
+[2026-08-05T00:28:29.173+0000] {taskinstance.py:2879} INFO - Executing <Task(BashOperator): dbt_seed> on 2026-08-04 00:00:00+00:00
+[2026-08-05T00:28:29.184+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'auto_dw_dbt_pipeline', 'dbt_seed', 'scheduled__2026-08-04T00:00:00+00:00', '--job-id', '50', '--raw', '--subdir', 'DAGS_FOLDER/dbt_pipeline_dag.py', '--cfg-path', '/tmp/tmpior2cuyk']
+[2026-08-05T00:28:29.190+0000] {standard_task_runner.py:105} INFO - Job 50: Subtask dbt_seed
+[2026-08-05T00:28:29.209+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=20634) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-08-05T00:28:29.210+0000] {standard_task_runner.py:72} INFO - Started process 20640 to run task
+[2026-08-05T00:28:29.273+0000] {task_command.py:467} INFO - Running <TaskInstance: auto_dw_dbt_pipeline.dbt_seed scheduled__2026-08-04T00:00:00+00:00 [running]> on host 227be5b3855b
+[2026-08-05T00:28:29.411+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-analyst' AIRFLOW_CTX_DAG_ID='auto_dw_dbt_pipeline' AIRFLOW_CTX_TASK_ID='dbt_seed' AIRFLOW_CTX_EXECUTION_DATE='2026-08-04T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-08-04T00:00:00+00:00'
+[2026-08-05T00:28:29.414+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-08-05T00:28:29.485+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-08-05T00:28:29.491+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/project/dbt/dbt && dbt seed --profiles-dir .']
+[2026-08-05T00:28:29.503+0000] {subprocess.py:86} INFO - Output:
+[2026-08-05T00:28:32.378+0000] {subprocess.py:93} INFO - [0m00:28:32  Running with dbt=1.12.0
+[2026-08-05T00:28:34.004+0000] {subprocess.py:93} INFO - [0m00:28:34  Registered adapter: snowflake=1.9.0
+[2026-08-05T00:28:34.516+0000] {subprocess.py:93} INFO - [0m00:28:34  [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+[2026-08-05T00:28:34.517+0000] {subprocess.py:93} INFO - There are 1 unused configuration paths:
+[2026-08-05T00:28:34.518+0000] {subprocess.py:93} INFO - - models.auto_dw.staging
+[2026-08-05T00:28:34.774+0000] {subprocess.py:93} INFO - [0m00:28:34  Found 1 seed, 5 models, 4 data tests, 515 macros
+[2026-08-05T00:28:34.776+0000] {subprocess.py:93} INFO - [0m00:28:34
+[2026-08-05T00:28:34.777+0000] {subprocess.py:93} INFO - [0m00:28:34  Concurrency: 4 threads (target='dev')
+[2026-08-05T00:28:34.780+0000] {subprocess.py:93} INFO - [0m00:28:34
+[2026-08-05T01:34:47.021+0000] {job.py:229} INFO - Heartbeat recovered after 3967.62 seconds
+[2026-08-05T01:34:51.609+0000] {subprocess.py:93} INFO - [0m01:34:51  1 of 1 START seed file BRONZE.cars_dirty ....................................... [RUN]
+[2026-08-05T01:34:57.722+0000] {subprocess.py:93} INFO - [0m01:34:57  1 of 1 OK loaded seed file BRONZE.cars_dirty ................................... [[32mINSERT 2120[0m in 6.11s]
+[2026-08-05T01:34:58.458+0000] {subprocess.py:93} INFO - [0m01:34:58
+[2026-08-05T01:34:58.460+0000] {subprocess.py:93} INFO - [0m01:34:58  Finished running 1 seed in 1 hours 6 minutes and 23.68 seconds (3983.68s).
+[2026-08-05T01:34:58.619+0000] {subprocess.py:93} INFO - [0m01:34:58
+[2026-08-05T01:34:58.620+0000] {subprocess.py:93} INFO - [0m01:34:58  [32mCompleted successfully[0m
+[2026-08-05T01:34:58.621+0000] {subprocess.py:93} INFO - [0m01:34:58
+[2026-08-05T01:34:58.623+0000] {subprocess.py:93} INFO - [0m01:34:58  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[2026-08-05T02:04:20.525+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-08-05T02:04:20.570+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-08-05T02:04:20.571+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=auto_dw_dbt_pipeline, task_id=dbt_seed, run_id=scheduled__2026-08-04T00:00:00+00:00, execution_date=20260804T000000, start_date=20260805T002829, end_date=20260805T020420
+[2026-08-05T02:04:20.602+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-08-05T02:04:20.630+0000] {taskinstance.py:3891} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-08-05T02:04:20.631+0000] {local_task_job_runner.py:240} INFO - ::endgroup::

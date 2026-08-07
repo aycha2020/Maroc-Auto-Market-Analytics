@@ -1,0 +1,105 @@
+[2026-07-30T06:52:30.717+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-07-30T06:52:30.735+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_test scheduled__2026-07-29T00:00:00+00:00 [queued]>
+[2026-07-30T06:52:30.745+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: auto_dw_dbt_pipeline.dbt_test scheduled__2026-07-29T00:00:00+00:00 [queued]>
+[2026-07-30T06:52:30.746+0000] {taskinstance.py:2856} INFO - Starting attempt 2 of 2
+[2026-07-30T06:52:30.760+0000] {taskinstance.py:2879} INFO - Executing <Task(BashOperator): dbt_test> on 2026-07-29 00:00:00+00:00
+[2026-07-30T06:52:30.768+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=14735) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-07-30T06:52:30.769+0000] {standard_task_runner.py:72} INFO - Started process 14739 to run task
+[2026-07-30T06:52:30.768+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'auto_dw_dbt_pipeline', 'dbt_test', 'scheduled__2026-07-29T00:00:00+00:00', '--job-id', '36', '--raw', '--subdir', 'DAGS_FOLDER/dbt_pipeline_dag.py', '--cfg-path', '/tmp/tmpkifi7xqg']
+[2026-07-30T06:52:30.770+0000] {standard_task_runner.py:105} INFO - Job 36: Subtask dbt_test
+[2026-07-30T06:52:30.832+0000] {task_command.py:467} INFO - Running <TaskInstance: auto_dw_dbt_pipeline.dbt_test scheduled__2026-07-29T00:00:00+00:00 [running]> on host 227be5b3855b
+[2026-07-30T06:52:30.908+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-analyst' AIRFLOW_CTX_DAG_ID='auto_dw_dbt_pipeline' AIRFLOW_CTX_TASK_ID='dbt_test' AIRFLOW_CTX_EXECUTION_DATE='2026-07-29T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-07-29T00:00:00+00:00'
+[2026-07-30T06:52:30.909+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-07-30T06:52:30.922+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-07-30T06:52:30.924+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/project/dbt/dbt && dbt test --profiles-dir .']
+[2026-07-30T06:52:30.933+0000] {subprocess.py:86} INFO - Output:
+[2026-07-30T06:52:32.658+0000] {subprocess.py:93} INFO - [0m06:52:32  Running with dbt=1.12.0
+[2026-07-30T06:52:33.372+0000] {subprocess.py:93} INFO - [0m06:52:33  Registered adapter: snowflake=1.9.0
+[2026-07-30T06:52:33.696+0000] {subprocess.py:93} INFO - [0m06:52:33  [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+[2026-07-30T06:52:33.697+0000] {subprocess.py:93} INFO - There are 1 unused configuration paths:
+[2026-07-30T06:52:33.698+0000] {subprocess.py:93} INFO - - models.auto_dw.staging
+[2026-07-30T06:52:33.878+0000] {subprocess.py:93} INFO - [0m06:52:33  Found 1 seed, 5 models, 4 data tests, 515 macros
+[2026-07-30T06:52:33.881+0000] {subprocess.py:93} INFO - [0m06:52:33
+[2026-07-30T06:52:33.882+0000] {subprocess.py:93} INFO - [0m06:52:33  Concurrency: 4 threads (target='dev')
+[2026-07-30T06:52:33.883+0000] {subprocess.py:93} INFO - [0m06:52:33
+[2026-07-30T06:52:37.951+0000] {subprocess.py:93} INFO - WARNING:snowflake.connector.vendored.urllib3.connectionpool:Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<snowflake.connector.vendored.urllib3.connection.HTTPSConnection object at 0x7d96f7575130>: Failed to establish a new connection: [Errno 101] Network is unreachable')': /session/v1/login-request?request_id=bb431f11-5a28-4f95-aec2-db8772b8acec&databaseName=AUTO_DW&schemaName=SILVER&warehouse=COMPUTE_WH&roleName=ACCOUNTADMIN&request_guid=e21657f4-2383-4af0-86b5-9980423f568a
+[2026-07-30T06:52:37.952+0000] {subprocess.py:93} INFO - WARNING:snowflake.connector.vendored.urllib3.connectionpool:Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<snowflake.connector.vendored.urllib3.connection.HTTPSConnection object at 0x7d96f7550c50>: Failed to establish a new connection: [Errno 101] Network is unreachable')': /session/v1/login-request?request_id=0372e579-c349-4f05-8566-ff5880366df7&databaseName=AUTO_DW&schemaName=SILVER&warehouse=COMPUTE_WH&roleName=ACCOUNTADMIN&request_guid=6167cc52-8f9f-42f9-b0f3-80f0302e16b6
+[2026-07-30T06:52:37.953+0000] {subprocess.py:93} INFO - WARNING:snowflake.connector.vendored.urllib3.connectionpool:Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<snowflake.connector.vendored.urllib3.connection.HTTPSConnection object at 0x7d96f7551d60>: Failed to establish a new connection: [Errno 101] Network is unreachable')': /session/v1/login-request?request_id=7487493c-93f1-4094-a646-1d209e6f3d86&databaseName=AUTO_DW&schemaName=SILVER&warehouse=COMPUTE_WH&roleName=ACCOUNTADMIN&request_guid=66cc7a44-49d6-470b-bef3-f1050983b287
+[2026-07-30T07:54:35.173+0000] {subprocess.py:93} INFO - [0m07:54:35
+[2026-07-30T07:54:35.198+0000] {subprocess.py:93} INFO - [0m07:54:35  Finished running  in 1 hours 2 minutes and 1.29 seconds (3721.29s).
+[2026-07-30T07:54:35.230+0000] {subprocess.py:93} INFO - [0m07:54:35  [[31mERROR[0m]: Encountered an error:
+[2026-07-30T07:54:35.259+0000] {subprocess.py:93} INFO - Database Error
+[2026-07-30T07:54:35.300+0000] {subprocess.py:93} INFO -   250001: Could not connect to Snowflake backend after 1 attempt(s).Aborting
+[2026-07-30T07:54:36.733+0000] {job.py:229} INFO - Heartbeat recovered after 3720.92 seconds
+[2026-07-30T07:54:36.847+0000] {subprocess.py:97} INFO - Command exited with return code 2
+[2026-07-30T07:54:36.861+0000] {taskinstance.py:3301} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 406, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 249, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 2.
+[2026-07-30T07:54:36.869+0000] {taskinstance.py:1225} INFO - Marking task as FAILED. dag_id=auto_dw_dbt_pipeline, task_id=dbt_test, run_id=scheduled__2026-07-29T00:00:00+00:00, execution_date=20260729T000000, start_date=20260730T065230, end_date=20260730T075436
+[2026-07-30T07:54:36.880+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-07-30T07:54:36.882+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 36 for task dbt_test (Bash command failed. The command returned a non-zero exit code 2.; 14739)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 115, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 2995, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 273, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3149, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3173, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 406, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 249, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 2.
+[2026-07-30T07:54:36.919+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 1
+[2026-07-30T07:54:36.936+0000] {taskinstance.py:3891} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-07-30T07:54:36.938+0000] {local_task_job_runner.py:240} INFO - ::endgroup::
